@@ -1,6 +1,6 @@
 # Weighted magnetic cycles: exact all-phase solutions and critical asymptotics
 
-**Release candidate v1 · not approved, licensed or published.** [中文入口](README.zh-CN.md) · [Full scientific manuscript](science/MANUSCRIPT.md) · [Machine entry](discovery.json) · [Reproduction](examples/README.md)
+**Public research release v1.** [中文入口](README.zh-CN.md) · [Full scientific manuscript](science/MANUSCRIPT.md) · [Machine entry](discovery.json) · [Reproduction](examples/README.md) · [Licenses](LICENSE.md)
 
 For a finite cycle (n≥3), positive edge compliances r, total mass M>0, and principal U(1) phase |θ|≤π, the global quadratic frustration energy and the best lowest generalized eigenvalue share a single scalar-current solution. The threshold is b=s, where b=max r and s=sum of the other compliances. At half flux, the optimal mass changes from a positive distribution to equal masses on the endpoints of the largest edge (closed simplex only).
 

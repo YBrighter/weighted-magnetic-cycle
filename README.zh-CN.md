@@ -1,6 +1,6 @@
 # 加权磁环的全相位精确解与临界渐近
 
-**拟公开候选 v1｜未采用、未批准许可、未发布。** [English](README.md) · [完整科学稿](science/MANUSCRIPT.md) · [复算](examples/README.md) · [智能入口](discovery.json)
+**公开科研版本 v1。** [English](README.md) · [完整科学稿](science/MANUSCRIPT.md) · [复算](examples/README.md) · [智能入口](discovery.json) · [许可与署名](LICENSE.md)
 
 有限环 n≥3、边柔度 r_i>0、总质量 M>0、U(1) 主相位 |θ|≤π。以 b=max r_i、s=Σr_i−b 表示最大柔度及其余柔度之和。全相位二阶 frustration index（每边计一次）和最低广义本征值的最优包络相差因子 M，并可通过唯一分支的标量电流 J 求出。半磁通处，b<s 时最优质量严格为正、相位最优场有两个共轭类；b≥s 时闭质量域最优质量仅在最大柔度边两端各 M/2，正质量域不取到最大值。不能把该结论解释为一般图、实际量子能级或固定质量能带。
 
