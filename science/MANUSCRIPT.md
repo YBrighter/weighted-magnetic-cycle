@@ -25,7 +25,9 @@ Set t_c=Σ_i asin(r_i/b) with principal asin on [0,1]. For 0<t≤π define angle
 
 For t=0 all α_i=0. Let g_i=(1−cos α_i)/r_i, G=Σg_i and d_i=g_{i−1}+g_i. Then
 
-$$I_2(t)=2G,\qquad u_i=\exp\left(i\sum_{h<i}α_h\right)$$
+```math
+I_2(t)=2G,\qquad u_i=\exp\left(i\sum_{h\lt i}α_h\right)
+```
 
 is a representative optimizer for positive θ. Conjugate for negative θ. Modulo common phase and in the same gauge, the unit-modulus optimizer is unique at t=0 and 0<t<π; at π it is unique for b≥s and has exactly two conjugate classes for b<s. If all r_i=r, I₂=4n sin²(t/(2n))/r. At π and b≥s, I₂=4/b.
 
@@ -88,7 +90,9 @@ In the critical case the leading coefficient multiplying δ^(2/3) is Mb(r_{i−1
 ## 5. Fixed positive masses at small phase (C-scope)
 This is a different problem: fix r_i>0 and m_i>0 (Σm_i=M) independently of θ. Let l_i=r_i/R, q_i=m_i/M, x_i=Σ_{h<i}l_h in [0,1). For small θ,
 
-$$\lambda_θ(m)=\frac{θ^2-D θ^4+O(θ^6)}{MR},\qquad D=\frac1{12}-\sum_{i<j}q_iq_j (x_j-x_i)(1-x_j+x_i).$$
+```math
+\lambda_θ(m)=\frac{θ^2-D θ^4+O(θ^6)}{MR},\qquad D=\frac1{12}-\sum_{i\lt j}q_iq_j (x_j-x_i)(1-x_j+x_i).
+```
 
 Equivalently D=∫_0^1 F(x)²dx with periodic mean-zero real primitive F′=Σq_iδ_{x_i}−dx in distributions. D is the squared worst-case error for quadrature Σq_i f(x_i) on periodic H¹ modulo constants, with norm ||f′||₂. Its unique optimum over weights summing to one is q_i=(l_{i−1}+l_i)/2 (positive), D_min=Σ l_i³/12.
 
