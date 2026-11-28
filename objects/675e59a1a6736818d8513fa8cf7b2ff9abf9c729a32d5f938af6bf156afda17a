@@ -1,0 +1,40 @@
+{
+  "profile": "ans-p1/0.1.1",
+  "kind": "asset",
+  "body": {
+    "title": "Exact historical target mapping",
+    "scope": "Factual mapping only; private original targets and review NIs are soft pointers, not reviews of new records",
+    "content": "ni:///sha-256;SYlU55GPUVL56IL_2yDQRgTb8DqF0sgRr-ylQPa2Qgk",
+    "mediaType": "application/json",
+    "source": {
+      "locator": "local:science/lineage.json",
+      "access": "available"
+    }
+  },
+  "requires": [
+    {
+      "id": "ni:///sha-256;SYlU55GPUVL56IL_2yDQRgTb8DqF0sgRr-ylQPa2Qgk",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;JS1RQVHrGuDQBh8DhYzzvTrn1yxtgpbdwIXX-Lrmttw",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;X6OT1WjDGJKHyMW_Ysgk8Kq9mByD3hHzAhDQdt0zsq4",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;TRoUYzrESdicbRw-01A_-hTQfRFGXDgzS1bxIoidNGQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;hYxNsUs1PTiK847aqmRbE0SUHUTOZtpvyH2NtvASvUE",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;fwIdq5RrA8SJRrwNDm6--L-K6fQTVXgRiHOeROPdx6I",
+      "kind": "record"
+    }
+  ]
+}

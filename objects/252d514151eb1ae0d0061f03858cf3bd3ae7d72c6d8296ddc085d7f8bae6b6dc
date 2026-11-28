@@ -1,0 +1,20 @@
+{
+  "profile": "ans-p1/0.1.1",
+  "kind": "asset",
+  "body": {
+    "title": "Historical lineage and review scope",
+    "scope": "Factual historical summary; private originals not public dependencies; no review migration",
+    "content": "ni:///sha-256;cJMnBzXdSUBvEasIHBrIJQ-ejpn4czW5HUSIpLUdWwc",
+    "mediaType": "text/markdown",
+    "source": {
+      "locator": "local:science/PROVENANCE.md",
+      "access": "available"
+    }
+  },
+  "requires": [
+    {
+      "id": "ni:///sha-256;cJMnBzXdSUBvEasIHBrIJQ-ejpn4czW5HUSIpLUdWwc",
+      "kind": "bytes"
+    }
+  ]
+}

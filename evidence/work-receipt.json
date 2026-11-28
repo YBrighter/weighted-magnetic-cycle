@@ -1,0 +1,85 @@
+{
+  "format": "ans-work-receipt/0.1",
+  "covers": [
+    {
+      "id": "ni:///sha-256;JS1RQVHrGuDQBh8DhYzzvTrn1yxtgpbdwIXX-Lrmttw",
+      "role": "generated",
+      "scope": "P13/provenance"
+    },
+    {
+      "id": "ni:///sha-256;B8EibxiMvxjuxnyQa1lWmZrbzdaFEZ9V0fgI-W9DO08",
+      "role": "generated",
+      "scope": "P13/references"
+    },
+    {
+      "id": "ni:///sha-256;pT79oYLVKjrROL2z_C36LXYIOKWt1ktHdkyAqSYbCJA",
+      "role": "generated",
+      "scope": "P13/manuscript"
+    },
+    {
+      "id": "ni:///sha-256;FL7VGluLojRBGxKk6esjaZ2h4cyqd1k8_K-kIfpHAWE",
+      "role": "generated",
+      "scope": "P13/reproduction"
+    },
+    {
+      "id": "ni:///sha-256;0xoz8PpMKwB7Xms-GZ0zmuNs-02azdryoFtdvvh-YsY",
+      "role": "generated",
+      "scope": "P13/reproduction-log"
+    },
+    {
+      "id": "ni:///sha-256;X6OT1WjDGJKHyMW_Ysgk8Kq9mByD3hHzAhDQdt0zsq4",
+      "role": "generated",
+      "scope": "P13/B-plus"
+    },
+    {
+      "id": "ni:///sha-256;TRoUYzrESdicbRw-01A_-hTQfRFGXDgzS1bxIoidNGQ",
+      "role": "generated",
+      "scope": "P13/F"
+    },
+    {
+      "id": "ni:///sha-256;hYxNsUs1PTiK847aqmRbE0SUHUTOZtpvyH2NtvASvUE",
+      "role": "generated",
+      "scope": "P13/T"
+    },
+    {
+      "id": "ni:///sha-256;fwIdq5RrA8SJRrwNDm6--L-K6fQTVXgRiHOeROPdx6I",
+      "role": "generated",
+      "scope": "P13/C-scope"
+    },
+    {
+      "id": "ni:///sha-256;Z15ZoaZzaBjYUT-oz3sv-av5xymjLV-Tiva_FWr9oXo",
+      "role": "generated",
+      "scope": "P13/lineage"
+    },
+    {
+      "id": "ni:///sha-256;Kc6wGS0LP6CsVS0yb11ysl8JY03q062z4V0ftPjw2J0",
+      "role": "generated",
+      "scope": "P13/readme-en"
+    },
+    {
+      "id": "ni:///sha-256;HJINrpaCPlD2AdkCPUc_gNKtW1i08qvzEK-a9ivsccI",
+      "role": "generated",
+      "scope": "P13/readme-zh"
+    }
+  ],
+  "actor": {
+    "attribution": "P9-P13 editorial preparation",
+    "basis": "self-reported",
+    "model": "GPT-6.2",
+    "provider": "OpenAI",
+    "deployment": null,
+    "configuration": null,
+    "session": null,
+    "runtime": "see reproduction log"
+  },
+  "relationship": "Editorial synthesis of exact authorized predecessors; no self-review; no adoption, no external release",
+  "actual_work": [
+    "Read task page; verified V13 bundle/handoff and W01 report hashes; checked V13 119 exact objects and declared roles; read pinned public protocol and collaboration specification; wrote manuscript and reproduction; ran finite demonstration."
+  ],
+  "rights_and_limits": {
+    "sharing": "candidate only, no permission granted; historical sources restricted and separately preserved",
+    "unknowns": "total task elapsed and billed cost unknown; no priority clearance or institutional peer review",
+    "no_adoption": true,
+    "no_publication": true
+  }
+}

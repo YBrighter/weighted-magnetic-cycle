@@ -1,0 +1,20 @@
+{
+  "profile": "ans-p1/0.1.1",
+  "kind": "asset",
+  "body": {
+    "title": "Bounded historical literature evidence",
+    "scope": "Public bibliographic metadata and mathematical comparisons inherited from prior sessions; priority not established",
+    "content": "ni:///sha-256;lNZT8wXJ_Od_y-w__9sKmpaiBTpoq7eJUhRxng3Kz5o",
+    "mediaType": "text/markdown",
+    "source": {
+      "locator": "local:science/REFERENCES.md",
+      "access": "available"
+    }
+  },
+  "requires": [
+    {
+      "id": "ni:///sha-256;lNZT8wXJ_Od_y-w__9sKmpaiBTpoq7eJUhRxng3Kz5o",
+      "kind": "bytes"
+    }
+  ]
+}

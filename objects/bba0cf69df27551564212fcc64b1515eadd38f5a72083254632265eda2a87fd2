@@ -1,0 +1,68 @@
+{
+  "profile": "ans-p1/0.1.1",
+  "kind": "asset",
+  "body": {
+    "title": "Editorial work receipt",
+    "scope": "Actual execution and rights limits",
+    "content": "ni:///sha-256;1OUhZd5AZEliea4vNcqA5xYPiqugQnLDmRlV9zutUZM",
+    "mediaType": "application/json",
+    "source": {
+      "locator": "local:evidence/work-receipt.json",
+      "access": "available"
+    }
+  },
+  "requires": [
+    {
+      "id": "ni:///sha-256;1OUhZd5AZEliea4vNcqA5xYPiqugQnLDmRlV9zutUZM",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;JS1RQVHrGuDQBh8DhYzzvTrn1yxtgpbdwIXX-Lrmttw",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;B8EibxiMvxjuxnyQa1lWmZrbzdaFEZ9V0fgI-W9DO08",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;pT79oYLVKjrROL2z_C36LXYIOKWt1ktHdkyAqSYbCJA",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;FL7VGluLojRBGxKk6esjaZ2h4cyqd1k8_K-kIfpHAWE",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;0xoz8PpMKwB7Xms-GZ0zmuNs-02azdryoFtdvvh-YsY",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;X6OT1WjDGJKHyMW_Ysgk8Kq9mByD3hHzAhDQdt0zsq4",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;TRoUYzrESdicbRw-01A_-hTQfRFGXDgzS1bxIoidNGQ",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;hYxNsUs1PTiK847aqmRbE0SUHUTOZtpvyH2NtvASvUE",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;fwIdq5RrA8SJRrwNDm6--L-K6fQTVXgRiHOeROPdx6I",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;Z15ZoaZzaBjYUT-oz3sv-av5xymjLV-Tiva_FWr9oXo",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;Kc6wGS0LP6CsVS0yb11ysl8JY03q062z4V0ftPjw2J0",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;HJINrpaCPlD2AdkCPUc_gNKtW1i08qvzEK-a9ivsccI",
+      "kind": "record"
+    }
+  ]
+}

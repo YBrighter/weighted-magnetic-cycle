@@ -1,0 +1,3 @@
+# License proposal — not a grant
+
+This is a private release candidate. No license or publication approval has been granted. Proposed, subject to the authorized decision maker verifying contributor and downstream rights: CC BY 4.0 for newly written exposition and original factual summaries, MIT for newly written demonstration and validator code. Historical original internal records, receipts, code, logs and third-party texts are not offered under either proposal. Bibliographic links do not grant redistribution rights. A future authorized release should include actual license texts, clarify the scope of each, and preserve attribution. Candidate repository name: `weighted-magnetic-cycle` (not reserved or approved).

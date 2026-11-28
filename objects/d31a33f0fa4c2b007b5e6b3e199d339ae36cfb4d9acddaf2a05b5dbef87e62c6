@@ -1,0 +1,24 @@
+{
+  "profile": "ans-p1/0.1.1",
+  "kind": "asset",
+  "body": {
+    "title": "Actual P13 reproduction log",
+    "scope": "New local demonstration, not independent review; finite sampling only",
+    "content": "ni:///sha-256;74FTD404oMENWPovIZjEO0RdqbrZp74BbdF74l7mbYw",
+    "mediaType": "text/plain",
+    "source": {
+      "locator": "local:evidence/reproduce.log",
+      "access": "available"
+    }
+  },
+  "requires": [
+    {
+      "id": "ni:///sha-256;74FTD404oMENWPovIZjEO0RdqbrZp74BbdF74l7mbYw",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;FL7VGluLojRBGxKk6esjaZ2h4cyqd1k8_K-kIfpHAWE",
+      "kind": "record"
+    }
+  ]
+}

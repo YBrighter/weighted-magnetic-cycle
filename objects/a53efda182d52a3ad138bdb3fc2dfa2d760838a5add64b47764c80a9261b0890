@@ -1,0 +1,28 @@
+{
+  "profile": "ans-p1/0.1.1",
+  "kind": "asset",
+  "body": {
+    "title": "Exact all-phase solutions for weighted magnetic cycles and critical asymptotics",
+    "scope": "New self-contained editorial proof text; not independently reviewed as this exact record",
+    "content": "ni:///sha-256;t4B6KxQ7zgqLUzibT5ggLXKS6dA8xRF8i7ViFsIeTjw",
+    "mediaType": "text/markdown",
+    "source": {
+      "locator": "local:science/MANUSCRIPT.md",
+      "access": "available"
+    }
+  },
+  "requires": [
+    {
+      "id": "ni:///sha-256;t4B6KxQ7zgqLUzibT5ggLXKS6dA8xRF8i7ViFsIeTjw",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;JS1RQVHrGuDQBh8DhYzzvTrn1yxtgpbdwIXX-Lrmttw",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;B8EibxiMvxjuxnyQa1lWmZrbzdaFEZ9V0fgI-W9DO08",
+      "kind": "record"
+    }
+  ]
+}

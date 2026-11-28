@@ -1,0 +1,31 @@
+{
+  "profile": "ans-p1/0.1.1",
+  "kind": "method",
+  "body": {
+    "title": "Bounded finite-cycle verification method",
+    "scope": "Selected rational triangles/rings, M=1; no arbitrary condition number guarantee",
+    "skill": "ni:///sha-256;IBanVR4tVQDN9JkfTy8Xa9YQXgD4vikDqrB6iiXDCWk",
+    "capabilities": [
+      "Python",
+      "NumPy",
+      "SciPy",
+      "mpmath"
+    ],
+    "input": "Fixed rational examples and principal phases in the script",
+    "output": "PSD, inverse spectrum, competing masses/angles, critical scaling and rational quadrature logs"
+  },
+  "requires": [
+    {
+      "id": "ni:///sha-256;IBanVR4tVQDN9JkfTy8Xa9YQXgD4vikDqrB6iiXDCWk",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;codLdmXA17or92I2oOQwKHIqE1vRFmvw0bTLyK5gZ8o",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;pT79oYLVKjrROL2z_C36LXYIOKWt1ktHdkyAqSYbCJA",
+      "kind": "record"
+    }
+  ]
+}

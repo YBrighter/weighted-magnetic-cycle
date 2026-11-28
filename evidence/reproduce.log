@@ -1,0 +1,14 @@
+Python 3.13.5 NumPy 2.3.5 SciPy 1.17.0 mpmath 1.3.0
+seed 131313; fixed rational examples, bounded floating-point checks
+pi [1, 1, 1] energy 2.999999999999999 mass [0.33333333333333337, 0.33333333333333337, 0.33333333333333337] certificate nullity 2
+pi [2, 1, 1] energy 2.0 mass [0.5, 0.5, 0.0] certificate nullity 2
+pi [3, 1, 1] energy 1.3333333333333333 mass [0.5, 0.5, 0.0] certificate nullity 1
+pi [4, 3, 2, 1] energy 0.8964305216085583 mass [0.29999999999999805, 0.39015297764534584, 0.20000000000000195, 0.1098470223546541] certificate nullity 2
+pi [2, 2, 1] energy 1.7499999999999987 mass [0.2857142857142857, 0.4285714285714285, 0.2857142857142857] certificate nullity 2
+phase certificates 25 competitor comparisons 2000 max relative negative PSD 2.8363704483983013e-16 max relative value residual 3.446132268436486e-13 max improvement 0.0
+critical delta=1e-6 energy ratio 0.999950001874902782 mass ratio 0.999875014373373447
+critical delta=1e-12 energy ratio 0.999999995000000019 mass ratio 0.999999987500000144
+critical delta=1e-24 energy ratio 0.99999999999999995 mass ratio 0.999999999999999875
+critical delta=1e-36 energy ratio 1.0 mass ratio 1.0
+exact trapezoid weights [Fraction(3, 8), Fraction(3, 8), Fraction(1, 4)] Dmin 5/384
+PASS; elapsed seconds 0.1696532929999819

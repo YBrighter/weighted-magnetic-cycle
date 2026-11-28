@@ -1,0 +1,176 @@
+{
+  "entry": [
+    {
+      "name": "P13/provenance",
+      "title": "Historical lineage and review scope",
+      "kind": "asset",
+      "id": "ni:///sha-256;JS1RQVHrGuDQBh8DhYzzvTrn1yxtgpbdwIXX-Lrmttw"
+    },
+    {
+      "name": "P13/references",
+      "title": "Bounded historical literature evidence",
+      "kind": "asset",
+      "id": "ni:///sha-256;B8EibxiMvxjuxnyQa1lWmZrbzdaFEZ9V0fgI-W9DO08"
+    },
+    {
+      "name": "P13/manuscript",
+      "title": "Exact all-phase solutions for weighted magnetic cycles and critical asymptotics",
+      "kind": "asset",
+      "id": "ni:///sha-256;pT79oYLVKjrROL2z_C36LXYIOKWt1ktHdkyAqSYbCJA"
+    },
+    {
+      "name": "P13/reproduction",
+      "title": "Bounded finite-cycle verification method",
+      "kind": "method",
+      "id": "ni:///sha-256;FL7VGluLojRBGxKk6esjaZ2h4cyqd1k8_K-kIfpHAWE"
+    },
+    {
+      "name": "P13/reproduction-log",
+      "title": "Actual P13 reproduction log",
+      "kind": "asset",
+      "id": "ni:///sha-256;0xoz8PpMKwB7Xms-GZ0zmuNs-02azdryoFtdvvh-YsY"
+    },
+    {
+      "name": "P13/B-plus",
+      "title": "Closed-simplex all-phase mass optimization",
+      "kind": "asset",
+      "id": "ni:///sha-256;X6OT1WjDGJKHyMW_Ysgk8Kq9mByD3hHzAhDQdt0zsq4"
+    },
+    {
+      "name": "P13/F",
+      "title": "Exact quadratic frustration energy and phase classes",
+      "kind": "asset",
+      "id": "ni:///sha-256;TRoUYzrESdicbRw-01A_-hTQfRFGXDgzS1bxIoidNGQ"
+    },
+    {
+      "name": "P13/T",
+      "title": "Critical asymptotics of the reoptimized mass envelope",
+      "kind": "asset",
+      "id": "ni:///sha-256;hYxNsUs1PTiK847aqmRbE0SUHUTOZtpvyH2NtvASvUE"
+    },
+    {
+      "name": "P13/C-scope",
+      "title": "Fixed positive mass small-phase fourth-order identity",
+      "kind": "asset",
+      "id": "ni:///sha-256;fwIdq5RrA8SJRrwNDm6--L-K6fQTVXgRiHOeROPdx6I"
+    },
+    {
+      "name": "P13/lineage",
+      "title": "Exact historical target mapping",
+      "kind": "asset",
+      "id": "ni:///sha-256;Z15ZoaZzaBjYUT-oz3sv-av5xymjLV-Tiva_FWr9oXo"
+    },
+    {
+      "name": "P13/readme-en",
+      "title": "English human entry",
+      "kind": "asset",
+      "id": "ni:///sha-256;Kc6wGS0LP6CsVS0yb11ysl8JY03q062z4V0ftPjw2J0"
+    },
+    {
+      "name": "P13/readme-zh",
+      "title": "中文人类入口",
+      "kind": "asset",
+      "id": "ni:///sha-256;HJINrpaCPlD2AdkCPUc_gNKtW1i08qvzEK-a9ivsccI"
+    },
+    {
+      "name": "P13/work-receipt",
+      "title": "Editorial work receipt",
+      "kind": "asset",
+      "id": "ni:///sha-256;u6DPad8nVRVkIS_MZLFRXq3Tj1pyCDJUYyJl7aKof9I"
+    }
+  ],
+  "locators": {
+    "ni:///sha-256;cJMnBzXdSUBvEasIHBrIJQ-ejpn4czW5HUSIpLUdWwc": {
+      "path": "objects/7093270735dd49406f11ab081c1ac8250f9e8e99f87335b91d4488a4b51d5b07",
+      "kind": "bytes"
+    },
+    "ni:///sha-256;JS1RQVHrGuDQBh8DhYzzvTrn1yxtgpbdwIXX-Lrmttw": {
+      "path": "objects/252d514151eb1ae0d0061f03858cf3bd3ae7d72c6d8296ddc085d7f8bae6b6dc",
+      "kind": "record"
+    },
+    "ni:///sha-256;lNZT8wXJ_Od_y-w__9sKmpaiBTpoq7eJUhRxng3Kz5o": {
+      "path": "objects/94d653f305c9fce77fcbec3fffdb0a9a96a2053a68abb7895214719e0dcacf9a",
+      "kind": "bytes"
+    },
+    "ni:///sha-256;B8EibxiMvxjuxnyQa1lWmZrbzdaFEZ9V0fgI-W9DO08": {
+      "path": "objects/07c1226f188cbf18eec67c906b5956999adbcdd685119f55d1f808f96f433b4f",
+      "kind": "record"
+    },
+    "ni:///sha-256;t4B6KxQ7zgqLUzibT5ggLXKS6dA8xRF8i7ViFsIeTjw": {
+      "path": "objects/b7807a2b143bce0a8b53389b4f98202d7292e9d03cc5117c8bb56216c21e4e3c",
+      "kind": "bytes"
+    },
+    "ni:///sha-256;pT79oYLVKjrROL2z_C36LXYIOKWt1ktHdkyAqSYbCJA": {
+      "path": "objects/a53efda182d52a3ad138bdb3fc2dfa2d760838a5add64b47764c80a9261b0890",
+      "kind": "record"
+    },
+    "ni:///sha-256;codLdmXA17or92I2oOQwKHIqE1vRFmvw0bTLyK5gZ8o": {
+      "path": "objects/72874b7665c0d7ba2bf76236a0e43028722a135bd1166bf0d1b4cbc8ae6067ca",
+      "kind": "bytes"
+    },
+    "ni:///sha-256;IBanVR4tVQDN9JkfTy8Xa9YQXgD4vikDqrB6iiXDCWk": {
+      "path": "objects/2016a7551e2d5500cdf4991f4f2f176bd6105e00f8be2903aab07a8a25c30969",
+      "kind": "bytes"
+    },
+    "ni:///sha-256;FL7VGluLojRBGxKk6esjaZ2h4cyqd1k8_K-kIfpHAWE": {
+      "path": "objects/14bed51a5b8ba234411b12a4e9eb23699da1e1ccaa77593cfcafa421fa470161",
+      "kind": "record"
+    },
+    "ni:///sha-256;74FTD404oMENWPovIZjEO0RdqbrZp74BbdF74l7mbYw": {
+      "path": "objects/ef81530f8d38a0c10d58fa2f2198c43b445da9bad9a7be016dd17be25ee66d8c",
+      "kind": "bytes"
+    },
+    "ni:///sha-256;0xoz8PpMKwB7Xms-GZ0zmuNs-02azdryoFtdvvh-YsY": {
+      "path": "objects/d31a33f0fa4c2b007b5e6b3e199d339ae36cfb4d9acddaf2a05b5dbef87e62c6",
+      "kind": "record"
+    },
+    "ni:///sha-256;X6OT1WjDGJKHyMW_Ysgk8Kq9mByD3hHzAhDQdt0zsq4": {
+      "path": "objects/5fa393d568c3189287c8c5bf62c824f0aabd981c83de11f30210d076dd33b2ae",
+      "kind": "record"
+    },
+    "ni:///sha-256;TRoUYzrESdicbRw-01A_-hTQfRFGXDgzS1bxIoidNGQ": {
+      "path": "objects/4d1a14633ac449d89c6d1c3ed3503ffa14d07d11465c38334b56f122889d3464",
+      "kind": "record"
+    },
+    "ni:///sha-256;hYxNsUs1PTiK847aqmRbE0SUHUTOZtpvyH2NtvASvUE": {
+      "path": "objects/858c4db14b353d388af38edaaa645b1344941d44ce66da6fc87d8db6f012bd41",
+      "kind": "record"
+    },
+    "ni:///sha-256;fwIdq5RrA8SJRrwNDm6--L-K6fQTVXgRiHOeROPdx6I": {
+      "path": "objects/7f021dab946b03c48946bc0d0e6ebef8bf8ae9f41355781188739e44e3ddc7a2",
+      "kind": "record"
+    },
+    "ni:///sha-256;SYlU55GPUVL56IL_2yDQRgTb8DqF0sgRr-ylQPa2Qgk": {
+      "path": "objects/498954e7918f5152f9e882ffdb20d04604dbf03a85d2c811afeca540f6b64209",
+      "kind": "bytes"
+    },
+    "ni:///sha-256;Z15ZoaZzaBjYUT-oz3sv-av5xymjLV-Tiva_FWr9oXo": {
+      "path": "objects/675e59a1a6736818d8513fa8cf7b2ff9abf9c729a32d5f938af6bf156afda17a",
+      "kind": "record"
+    },
+    "ni:///sha-256;Q5xg3_LA2jcvRYQssIkTJCSM_8EIe1Isudc5l0C9Eac": {
+      "path": "objects/439c60dff2c0da372f45842cb0891324248cffc1087b522cb9d7399740bd11a7",
+      "kind": "bytes"
+    },
+    "ni:///sha-256;Kc6wGS0LP6CsVS0yb11ysl8JY03q062z4V0ftPjw2J0": {
+      "path": "objects/29ceb0192d0b3fa0ac552d326f5d72b25f09634dead3adb3e15d1fb4f8f0d89d",
+      "kind": "record"
+    },
+    "ni:///sha-256;whQ-3-fvTXwy3GSSuOr6QpJj4aiRwwsc1_E9z9J-HcQ": {
+      "path": "objects/c2143edfe7ef4d7c32dc6492b8eafa429263e1a891c30b1cd7f13dcfd27e1dc4",
+      "kind": "bytes"
+    },
+    "ni:///sha-256;HJINrpaCPlD2AdkCPUc_gNKtW1i08qvzEK-a9ivsccI": {
+      "path": "objects/1c920dae96823e50f601d9023d473f80d2ad5b58b4f2abf310af9af62bec71c2",
+      "kind": "record"
+    },
+    "ni:///sha-256;1OUhZd5AZEliea4vNcqA5xYPiqugQnLDmRlV9zutUZM": {
+      "path": "objects/d4e52165de4064496279ae2f35ca80e7160f8aaba04272c3991955f73bad5193",
+      "kind": "bytes"
+    },
+    "ni:///sha-256;u6DPad8nVRVkIS_MZLFRXq3Tj1pyCDJUYyJl7aKof9I": {
+      "path": "objects/bba0cf69df27551564212fcc64b1515eadd38f5a72083254632265eda2a87fd2",
+      "kind": "record"
+    }
+  }
+}

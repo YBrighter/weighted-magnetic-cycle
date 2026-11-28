@@ -1,0 +1,10 @@
+{
+  "layout": "ans-local-discovery/0.1",
+  "catalogs": [
+    {
+      "path": "catalog.json",
+      "sha256": "c93752ccc62a9bd8adf4e0ac658546622ba7ecc326d38cfcbfa3d17ba143a9e6",
+      "purpose": "New P13 candidate records only; private historical predecessors not redistributed"
+    }
+  ]
+}

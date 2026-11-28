@@ -1,0 +1,28 @@
+{
+  "profile": "ans-p1/0.1.1",
+  "kind": "asset",
+  "body": {
+    "title": "中文人类入口",
+    "scope": "候选成果概览与证据边界",
+    "content": "ni:///sha-256;whQ-3-fvTXwy3GSSuOr6QpJj4aiRwwsc1_E9z9J-HcQ",
+    "mediaType": "text/markdown",
+    "source": {
+      "locator": "local:README.zh-CN.md",
+      "access": "available"
+    }
+  },
+  "requires": [
+    {
+      "id": "ni:///sha-256;whQ-3-fvTXwy3GSSuOr6QpJj4aiRwwsc1_E9z9J-HcQ",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;pT79oYLVKjrROL2z_C36LXYIOKWt1ktHdkyAqSYbCJA",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;0xoz8PpMKwB7Xms-GZ0zmuNs-02azdryoFtdvvh-YsY",
+      "kind": "record"
+    }
+  ]
+}

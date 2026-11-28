@@ -1,0 +1,28 @@
+{
+  "profile": "ans-p1/0.1.1",
+  "kind": "asset",
+  "body": {
+    "title": "Closed-simplex all-phase mass optimization",
+    "scope": "n≥3, r_i>0, M>0, principal theta, positive vs closed mass simplex; see §§1,3,6; new candidate, not adopted or independently reviewed as new NI",
+    "content": "ni:///sha-256;t4B6KxQ7zgqLUzibT5ggLXKS6dA8xRF8i7ViFsIeTjw",
+    "mediaType": "text/markdown",
+    "source": {
+      "locator": "local:science/MANUSCRIPT.md",
+      "access": "available"
+    }
+  },
+  "requires": [
+    {
+      "id": "ni:///sha-256;t4B6KxQ7zgqLUzibT5ggLXKS6dA8xRF8i7ViFsIeTjw",
+      "kind": "bytes"
+    },
+    {
+      "id": "ni:///sha-256;pT79oYLVKjrROL2z_C36LXYIOKWt1ktHdkyAqSYbCJA",
+      "kind": "record"
+    },
+    {
+      "id": "ni:///sha-256;0xoz8PpMKwB7Xms-GZ0zmuNs-02azdryoFtdvvh-YsY",
+      "kind": "record"
+    }
+  ]
+}
